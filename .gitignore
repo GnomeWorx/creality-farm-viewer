@@ -1,0 +1,9 @@
+build/
+cmake-build-debug/
+.idea/
+*.user
+*.user.*
+*.swp
+*.swo
+*~
+.cache/
