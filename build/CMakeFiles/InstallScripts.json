@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sfarrant/CLionProjects/creality-farm-viewer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

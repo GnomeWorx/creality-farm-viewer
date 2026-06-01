@@ -1,0 +1,5 @@
+/home/sfarrant/CLionProjects/creality-farm-viewer/build/CMakeFiles/creality-farm-viewer.dir
+/home/sfarrant/CLionProjects/creality-farm-viewer/build/CMakeFiles/edit_cache.dir
+/home/sfarrant/CLionProjects/creality-farm-viewer/build/CMakeFiles/rebuild_cache.dir
+/home/sfarrant/CLionProjects/creality-farm-viewer/build/CMakeFiles/creality-farm-viewer_autogen_timestamp_deps.dir
+/home/sfarrant/CLionProjects/creality-farm-viewer/build/CMakeFiles/creality-farm-viewer_autogen.dir
